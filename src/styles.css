@@ -77,16 +77,6 @@ button {
   padding: 5px 7px;
   border-radius: 5px;
 }
-.workspace-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px;
-  border: 1px solid #eeeff3;
-  border-radius: 11px;
-  margin: 0 0 29px;
-}
-.workspace-avatar,
 .profile-avatar {
   display: grid;
   place-items: center;
@@ -97,21 +87,15 @@ button {
   border-radius: 10px;
   font-weight: 700;
 }
-.workspace-label strong,
 .profile-card strong {
   font-size: 12px;
   display: block;
 }
-.workspace-label small,
 .profile-card small {
   font-size: 10px;
   color: #a0a1aa;
   display: block;
   margin-top: 3px;
-}
-.chevron {
-  margin-left: auto;
-  color: #999;
 }
 .side-section-heading {
   display: flex;
@@ -728,14 +712,6 @@ button {
   .brand-mark {
     width: 34px;
     height: 34px;
-  }
-  .workspace-label {
-    padding: 5px;
-    border: 0;
-    margin-bottom: 20px;
-  }
-  .workspace-label > span:not(.workspace-avatar) {
-    display: none;
   }
   .side-section-heading {
     font-size: 0;

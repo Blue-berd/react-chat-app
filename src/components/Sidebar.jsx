@@ -31,14 +31,6 @@ export default function Sidebar() {
         </span>
         <span className="brand-badge">MESSAGES</span>
       </div>
-      <div className="workspace-label">
-        <span className="workspace-avatar">J</span>
-        <span>
-          <strong>Jay’s workspace</strong>
-          <small>Personal space</small>
-        </span>
-        <span className="chevron">⌄</span>
-      </div>
       <div className="side-section-heading">
         <span>MESSAGES</span>
         <button
