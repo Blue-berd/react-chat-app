@@ -22,7 +22,7 @@ export default function ChatPage() {
       <div className="main-column">
         <div className="topbar">
           <span>
-            YOUR SPACE <b>/</b> MESSAGES
+            WHATSUPP <b>/</b> MESSAGES
           </span>
           <div className="topbar-right">
             <span className="secure-label">

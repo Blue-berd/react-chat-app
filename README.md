@@ -1,4 +1,4 @@
-# Goodtalk — React Chat App
+# WhatsUpp — React Chat App
 
 A responsive chat frontend built with React, React Router, and hooks. The seeded
 contacts and starter conversations come from local JSON-style JavaScript data;

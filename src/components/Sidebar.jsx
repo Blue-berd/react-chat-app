@@ -25,9 +25,9 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="brand">
-        <span className="brand-mark">g</span>
+        <span className="brand-mark">W</span>
         <span>
-          goodtalk<span className="brand-period">.</span>
+          WhatsUpp<span className="brand-period">.</span>
         </span>
         <span className="brand-badge">MESSAGES</span>
       </div>
