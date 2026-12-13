@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/react-chat-app/',
+  // GitHub Pages needs the repository path; Vercel serves from the domain root.
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/react-chat-app/' : '/',
 });
