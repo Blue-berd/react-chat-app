@@ -1,6 +1,8 @@
 # Goodtalk — React Chat App
 
-A responsive chat frontend built with React, React Router, and hooks. The seeded contacts and starter conversations come from local JSON-style JavaScript data; conversations and messages persist in `localStorage` between refreshes.
+A responsive chat frontend built with React, React Router, and hooks. The seeded
+contacts and starter conversations come from local JSON-style JavaScript data;
+conversations and messages persist in `localStorage` between refreshes.
 
 ## Run locally
 
@@ -32,10 +34,13 @@ src/
   styles.css    Responsive visual system
 ```
 
-No Redux is used; the assignment asks for hooks only. `ChatContext` provides the shared hook-based state while `localStorage` preserves it after refresh.
+No Redux is used; the assignment asks for hooks only. `ChatContext` provides the
+shared hook-based state while `localStorage` preserves it after refresh.
 
 ## Hosting
 
-Build with `npm run build`; the deployable site is written to `dist/`. The `dist` directory can be hosted on Netlify, Firebase Hosting, or GitHub Pages.
+Build with `npm run build`; the deployable site is written to `dist/`. The
+`dist` directory can be hosted on Netlify, Firebase Hosting, or GitHub Pages.
 
-The published demo uses hash-based routes so direct chat links work on static GitHub Pages hosting.
+The published demo uses hash-based routes so direct chat links work on static
+GitHub Pages hosting.
